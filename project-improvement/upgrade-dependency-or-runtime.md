@@ -1,0 +1,10 @@
+# Upgrade a dependency or runtime
+
+Carry out a requested dependency, framework, toolchain, or runtime upgrade. Establish a target from the request, project constraints, and supported upgrade paths. Proceed on reversible compatibility decisions. If the choice materially changes a public contract, platform support, cost, or risk, recommend a target and ask about the unresolved decision while continuing independent checks.
+
+1. Establish the versions and a representative baseline. Inspect manifests, lockfiles, version pins, CI and runner images, containers, deployment configuration, generated artifacts, and documentation where they apply. Use primary release notes and compatibility guidance for the relevant versions. Identify required intermediate steps, transitive constraints, and deprecated behavior the project actually uses.
+2. Make a cohesive upgrade with the project's tools. Keep pins and generated files consistent and limit adjacent changes to compatibility work. Preserve public contracts and stored data unless the requested scope changes them. For components that may run mixed versions, verify the relevant combinations or document the rollout order they require.
+3. Verify with a clean install and build using the updated pins and lockfiles, then exercise the relevant normal entry points and failure paths. Run the available focused and broader checks and compare results with the baseline. Report environment or hosted checks you could not run and identify the prerequisite.
+4. Review the final diff and follow the authorized Git workflow. Fetch before integration, inspect branch rules and CI and release triggers before publication, and follow permitted checks to a result. Obtain separate authorization for production access, deployment, paid actions, and destructive operations. If publication would trigger an unauthorized deployment, finish local verification and use a verified non-deploying route when available.
+
+Report previous and new versions, verified compatibility, key check results, and actual Git and release status. Name outstanding rollout prerequisites and the recovery path if the new version fails.

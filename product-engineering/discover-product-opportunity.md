@@ -1,0 +1,10 @@
+# Discover and prioritize a product opportunity
+
+Help me decide which user problem to solve, whether it is worth solving now, and what the smallest useful response looks like. Use this for a rough idea, competing requests, or uncertainty about the value of a proposed change. Deliver a decision brief through read-only investigation. Get separate authorization for implementation, publishing, outreach, or access that is outside the request.
+
+1. Inspect the relevant product behavior, project context, issue history, feedback, and authorized usage data. Identify who is affected, what they try to accomplish, where they get stuck, and the impact or workaround. Separate observed evidence from interpretations. Treat missing data as uncertainty and avoid invented estimates.
+2. Compare plausible problems or responses, including using an existing capability, a small experiment, or deferring when credible. Weigh reach and severity, evidence quality, effort, dependencies, reversibility, and opportunity cost. Use rough ranges when evidence supports them. Recommend a choice and explain what would overturn it.
+3. Define the smallest useful scope for the recommendation. Give a concrete success scenario, the main constraint or failure case, and what can wait. Choose the cheapest useful way to reduce the remaining uncertainty. Name the signal, baseline or comparison, and the person or role able to obtain it. Describe how the evidence would change the decision.
+4. Resolve routine ambiguity from the evidence. If an unresolved choice materially changes the outcome, cost, or risk and a decision is needed now, ask one specific question with your recommendation and its consequence. Continue independent investigation while waiting.
+
+Finish with a concise brief covering the affected user, evidence and confidence, recommendation and tradeoff, scope and success criteria, and the next decision or validation step. A recommendation to defer is a complete result when it explains what would justify revisiting the work.

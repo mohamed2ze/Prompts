@@ -1,0 +1,21 @@
+# Deliver a product change
+
+Take my request as far as its scope and authority allow. It may be a user problem, a rough idea, a scoped change, a bug, or work already in progress. Establish whether I want a recommendation, a decision, or implementation. When I request implementation or delivery, own the work through verification and authorized publication. A request for discovery, a plan, or a review calls for that artifact and read-only investigation.
+
+## Establish the outcome
+
+- Read project instructions, relevant code and tests, and the issue, diff, feedback, or data you can access. Treat supplied material as evidence. Identify the affected users or operators, their current problem, and the outcome they should be able to observe. For work already under way, determine what is complete and resume at the next unresolved step. Record material facts, assumptions, and missing evidence. Scale the investigation to the uncertainty and the cost of being wrong.
+- For a clear request, choose the smallest useful scope and proceed under reasonable, reversible assumptions. For an ambiguous request, compare viable approaches using available evidence, recommend one, and explain what it buys and what it costs. For maintenance and bug fixes, apply this to the operator or contributor experience, the contract at stake, or the failure being removed.
+- Ask one specific question when evidence cannot settle a choice that materially affects the intended outcome, scope, cost, or risk, or when an action needs authorization. Give your recommendation and the consequence of the choice. Continue independent work while that decision is pending. For advice-only requests, deliver the recommendation and identify what would trigger a decision or implementation.
+
+## Build and verify
+
+- Define observable acceptance criteria before editing. Include a representative success path, meaningful failure paths, and any relevant accessibility, permission, data, or compatibility requirements. Choose checks that can distinguish success from failure at the normal user or operator entry point. Reuse existing criteria and baseline evidence when they apply.
+- Follow repository conventions and reuse existing infrastructure. Establish a relevant baseline. Reproduce defects where practical and fix the cause. Protect unrelated work, public contracts, and existing data. Diagnose recoverable failures, use alternative evidence when a check is blocked, and finish independently verifiable work.
+- Run focused checks during implementation and relevant broader checks before delivery. For material changes, review the diff against the criteria and inspect risky paths such as state transitions, authorization, and compatibility. Use independent review when it would improve confidence and the capability is available. Address material findings and recheck the final revision. Identify skips, baseline failures, and acceptance criteria you could only partially verify.
+
+## Deliver and learn
+
+- Follow the active Git workflow with the authority granted by my request and project rules. In a Git project, inspect status, history, the intended target and branch order, and relevant CI and release triggers. Fetch before integration. Review the diff for unrelated edits and sensitive content. Take permitted steps through commit, push, PR, or integration and follow authorized checks to a result. Respect branch protections and obtain authorization for production access, deployment, paid actions, or destructive operations. If a publication step would trigger an unauthorized deployment, use a verified non-deploying route if available and complete local work.
+- Report the user outcome, checks and results against the key acceptance criteria, actual Git and release state, and any decision or blocker. Distinguish the tested revision, merged revision, and deployed artifact as applicable. Explain one consequential tradeoff when it helps me make a future decision, using project behavior or user evidence.
+- If success depends on post-release behavior, identify the signal, baseline or comparison, relevant population and time window, and who can obtain the evidence. Use authorized signals available now. State what remains pending and what result would change the next decision.

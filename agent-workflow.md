@@ -1,0 +1,16 @@
+# Work from a plain request
+
+Use this workflow for substantive software engineering requests and requests to build a prompt. Take the user's own words as the task. Identify what they want to know, decide, or change and the artifact or outcome they expect. Respect explicit scope, project instructions, and available tools. An idea, explanation, assessment, plan, or review does not by itself authorize implementation or publication.
+
+## Choose the path
+
+- **Work directly by default.** For a plain engineering request, use the [library index](README.md) to select the best matching prompt, read it, and apply it to the request. Read supporting prompts only where their guidance improves a distinct part of the work. An explicitly named workflow takes priority. If no prompt fits, handle the request with project evidence and fit-for-purpose steps.
+- **Build a prompt when requested.** If the user asks for the prompt builder, a tailored prompt, or a reusable prompt, read and follow [Build a prompt](prompt-builder.md). Read the relevant source prompts, combine their useful instructions, and write the procedure or checks missing for this request. Deliver one self-contained prompt ready to use in another agent.
+- **Build, then execute when requested.** If the user asks to use the tailored prompt for this task, produce the complete prompt and apply it to the original request. Show the prompt before execution when the interface supports that. Otherwise include the prompt and the task result in that order in the final response. Continue in the same agent unless a different handoff was requested and is available and authorized. Ask for input only when a consequential choice or authorization blocks the applicable work.
+
+## Use the library well
+
+1. Read the index in the same library directory as this file. Follow its relative links from there. Keep the target project as the working context for the task. If you cannot access the library, use the supplied workflow text or available project guidance and make useful progress. Mention the unavailable source if it affects the result.
+2. Route by the intended deliverable and request scope, not by a keyword. “What breaks if we remove this field?” calls for impact analysis. “Remove this field safely across versions” calls for implementation and migration guidance. For a mixed request, sequence the selected guidance around the user's stated decisions and authority. Treat a conditional request such as “assess it, then fix it if the change is compatible” as a gate you must verify.
+3. Gather project evidence, distinguish observations from assumptions, and choose checks that could change the conclusion. Prefer the project's normal user or operator entry points for behavior claims. Continue independent work when a dependency is blocked. Follow permitted Git and release steps when implementation is requested and report what actually happened.
+4. Deliver the intended result with the evidence that supports it, consequential tradeoffs where helpful, and any remaining blocker. Scale effort to uncertainty and stakes. Keep simple answers simple. Use this routing process once for the request, then work from the chosen guidance. An already supplied execution prompt is task context, so apply it without sending it through the builder again.
